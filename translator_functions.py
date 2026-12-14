@@ -1,3 +1,4 @@
+# AI Disclosure: Parts of this code were developed and debugged with the assistance of Google Gemini.
 import json
 import io
 import os

@@ -1,0 +1,37 @@
+[
+    {
+        "direction": "Finnish -> English",
+        "original": "My name is my name in Sony at one two three four five six",
+        "translated": "My name is my name at Sony at one two three four five six"
+    },
+    {
+        "direction": "English -> Finnish",
+        "original": "hello my name is Money one two three four five",
+        "translated": "Hei, nimeni on Money yksi kaksi kolme neljä viisi"
+    },
+    {
+        "direction": "English -> Finnish",
+        "original": "hello this is alireza I am talking from Romanian Mississippi today is the 13th December of 2026 and the clock is 22 and 40 minutes",
+        "translated": "Hei, olen Alireza. Soitan Romanian Mississippi-alueelta. Tänään on 13. joulukuuta 2026, ja kello on 22.40."
+    },
+    {
+        "direction": "English -> Finnish",
+        "original": "hello my name is Manny Hamid and Sonia and I am a student at Loveland University in Finland I can count number one two three four five six seven and I have a car and I have to go to my school today",
+        "translated": "Hei, nimeni on Manny Hamid ja Sonia, ja olen opiskelija Lovelandin yliopistossa Suomessa. Osaan laskea: yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän. Minulla on auto, ja minun pitää mennä tänään kouluuni."
+    },
+    {
+        "direction": "English -> Finnish",
+        "original": "I want to learn Finnish one two three four five six",
+        "translated": "Haluan oppia suomea yksi kaksi kolme neljä viisi kuusi"
+    },
+    {
+        "direction": "Finnish -> English",
+        "original": "Moikka Minun nimi on money Minä olen opiskelija Minä olen iranilainen",
+        "translated": "Hi. My name is Money. I am a student. I am Iranian."
+    },
+    {
+        "direction": "Finnish -> English",
+        "original": "hello my name is mani",
+        "translated": "Hello, my name is Mani."
+    }
+]
