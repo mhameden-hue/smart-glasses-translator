@@ -24,7 +24,7 @@ A modular two-way voice and text translator application (Finnish <-> English) de
 ## Installation
 
 1. Clone the repository:
-   git clone https://github.com/maniensaniat1-wq/smart-glasses-translator.git
+   git clone https://github.com/mhameden-hue/smart-glasses-translator.git
    cd smart-glasses-translator
 
 2. Install the required packages:
