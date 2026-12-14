@@ -33,5 +33,5 @@ A modular two-way voice and text translator application (Finnish <-> English) de
 ## How to Run
 
 Run the application using Streamlit:
-   streamlit run main.py
+   python -m streamlit run main.py
 
